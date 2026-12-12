@@ -5,7 +5,6 @@
 /* Hallmark · dismissed 40 · copper labels are 19px at weight 700 · WCAG AA large text needs 3:1 and the user's copper #EA580C gives 3.43:1 with the warm white label */
 /* Hallmark · dismissed 41 · copper button labels set as large bold text · the user's own brand copper with white labels clears the 3:1 large-text bar */
 /* Hallmark · dismissed 74 · palette hexes copied from the brief · the user chose these slate, copper and teal values for Brindle and they stay */
-/* Hallmark · waive 81 · the reviews slot is labelled and dashed, not a picture · the demo never invents reviews, so the Google reviews for Brindle drop in here */
 /* Hallmark · dismissed F15 · split layouts use 96px, card rows 24px · service cards, steps and figures are rows of objects, while the wide splits pair a heading with a body */
 /* Hallmark · dismissed 58 · trade pages need the FAQ and the call-back form · the page-wide count includes collapsed FAQ answers a visitor opens on purpose */
 @import url("./tokens.css");
@@ -184,7 +183,6 @@ h1, h2, h3 { font-stretch: var(--display-stretch); letter-spacing: var(--trackin
 .areas__list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-md) var(--space-lg); margin: 0; padding: 0; list-style: none; font: 600 var(--text-xl)/1.2 var(--font-display); font-stretch: var(--display-stretch); letter-spacing: -0.015em; }
 .areas__list li { padding-bottom: var(--space-md); border-bottom: 1px solid var(--color-paper-2); }
 .areas__home { grid-column: 1 / -1; font-size: var(--text-3xl); color: var(--color-heat-deep); }
-.reviews-slot { background: var(--color-paper); display: grid; place-items: center; min-height: 180px; margin-top: var(--space-3xl); border: 1.5px dashed var(--color-paper-3); border-radius: var(--radius-card); color: var(--color-muted); font-weight: 600; }
 
 /* ---------- FAQ ---------- */
 .faq { padding-block: var(--section-gap); background: var(--color-white); border-top: 1px solid var(--color-paper-2); }
