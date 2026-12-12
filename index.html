@@ -58,13 +58,13 @@
   <main id="main">
     <!-- ============ Hero ============ -->
     <section class="hero" id="top" aria-labelledby="hero-title">
-      <figure class="hero__photo" data-slot="hero" data-alt="Brindle engineer servicing a wall-mounted air conditioning unit">
-        <img src="images/hero-ac-engineer.webp" width="735" height="490" fetchpriority="high"
-             alt="An engineer in a navy uniform and gloves cleaning the filter of a wall-mounted air conditioning unit">
+      <figure class="hero__photo" data-slot="hero" data-alt="Brindle plumber fitting a waste trap under a bathroom vanity">
+        <img src="images/hero-plumber.webp" width="1840" height="1035" fetchpriority="high"
+             alt="A plumber in navy workwear kneeling to fit the waste pipe under a bathroom basin, his tool bag open on the floor">
       </figure>
       <div class="container hero__inner">
         <h1 id="hero-title" class="hero__title">Boilers, heat pumps and AC in&nbsp;Maidstone</h1>
-        <p class="hero__lede">Breakdowns reached within four hours, and every job priced in writing first.</p>
+        <p class="hero__lede">Breakdowns reached within four hours, and every job priced in writing first</p>
         <div class="hero__actions">
           <a class="btn btn--heat" href="tel:+441632960418">Call 01632 960 418</a>
           <a class="btn btn--ghost" href="#quote">Get a free quote</a>
@@ -75,34 +75,40 @@
           <li><svg aria-hidden="true" viewBox="0 0 20 20"><rect x="1" y="1" width="18" height="18" rx="3"/><path d="M5.5 10.5l3 3 6-7"/></svg>Gas Safe and F-Gas engineers</li>
         </ul>
       </div>
-      <div class="hero__edge" aria-hidden="true"></div>
     </section>
 
     <!-- ============ About + figures ============ -->
     <section class="about" aria-labelledby="about-title">
-      <div class="container about__grid">
-        <div class="about__figures">
-          <h2 id="about-title" class="about__label">Brindle in numbers</h2>
-          <dl class="figures">
-            <div><dt>Boilers serviced and repaired</dt><dd><span class="count" data-to="2400" data-suffix="+">2,400+</span></dd></div>
-            <div><dt>Years on the tools in Kent</dt><dd><span class="count" data-to="14">14</span></dd></div>
-            <div><dt>Hours to reach a breakdown</dt><dd><span class="count" data-to="4">4</span></dd></div>
-            <div><dt>Year workmanship guarantee</dt><dd><span class="count" data-to="5">5</span></dd></div>
-          </dl>
-          <p class="figures__note">Sample figures for this concept site.</p>
-        </div>
-        <div class="about__text">
-          <p class="about__statement">
-            <span class="dim">Brindle is a Maidstone firm of six engineers.</span>
-            The van that quotes is the van that fits.
-            <span class="dim">No subcontractors, no call centre:</span>
-            you ring, an engineer answers, and the price we write down is the price you pay.
-          </p>
-          <div class="about__actions">
-            <a class="btn btn--heat" href="#quote">Book an engineer</a>
-            <a class="btn btn--navy" href="#services">See our services</a>
+      <div class="container">
+        <div class="about__grid">
+          <div class="about__text">
+            <h2 id="about-title" class="about__label">About Brindle</h2>
+            <p class="about__statement">
+              <span class="dim">Brindle is a Maidstone firm of six engineers.</span>
+              The van that quotes is the van that fits.
+              <span class="dim">No subcontractors, no call centre:</span>
+              you ring, an engineer answers, and the price we write down is the price you pay.
+            </p>
+            <div class="about__actions">
+              <a class="btn btn--heat" href="#quote">Book an engineer</a>
+              <a class="btn btn--navy" href="#services">See our services</a>
+            </div>
           </div>
+          <figure class="about__photo">
+            <div class="about__frame" data-slot="about" data-alt="Brindle engineer servicing a wall-mounted air conditioning unit">
+              <img src="images/hero-ac-engineer.webp" width="735" height="490" loading="lazy" decoding="async"
+                   alt="An engineer in a navy uniform and gloves cleaning the filter of a wall-mounted air conditioning unit">
+            </div>
+            <figcaption>Annual service on a wall-mounted split unit</figcaption>
+          </figure>
         </div>
+        <dl class="figures" aria-label="Brindle in numbers">
+          <div><dt>Boilers serviced and repaired</dt><dd><span class="count" data-to="2400" data-suffix="+">2,400+</span></dd></div>
+          <div><dt>Years on the tools in Kent</dt><dd><span class="count" data-to="14">14</span></dd></div>
+          <div><dt>Hours to reach a breakdown</dt><dd><span class="count" data-to="4">4</span></dd></div>
+          <div><dt>Year workmanship guarantee</dt><dd><span class="count" data-to="5">5</span></dd></div>
+        </dl>
+        <p class="figures__note">Sample figures for this concept site</p>
       </div>
     </section>
 
@@ -114,7 +120,7 @@
           <div class="deal__bloom" aria-hidden="true"></div>
           <div class="deal__light" data-light aria-hidden="true"></div>
           <div class="deal__head">
-            <h2 id="services-title" class="deal__title">Four jobs we do every week.<span class="deal__sub">Heating, water and air, under one roof.</span></h2>
+            <h2 id="services-title" class="deal__title">Four jobs we do every week<span class="deal__sub">Heating, water and air, under one roof</span></h2>
           </div>
           <div class="deal__stage" data-deal-stage aria-hidden="true"></div>
 
@@ -161,17 +167,17 @@
           <li class="glow" data-tone="heat">
             <span class="how__when">Today</span>
             <h3 class="how__step">Call or send the form</h3>
-            <p>An engineer picks up and books a time that suits you.</p>
+            <p>An engineer picks up and books a time that suits you</p>
           </li>
           <li class="glow" data-tone="air">
             <span class="how__when">Within 48 hours</span>
             <h3 class="how__step">Survey and fixed quote</h3>
-            <p>We see the job in person and email a written price.</p>
+            <p>We see the job in person and email a written price</p>
           </li>
           <li class="glow" data-tone="heat">
             <span class="how__when">On the day</span>
             <h3 class="how__step">Fitted, tested, signed off</h3>
-            <p>Certificate issued, warranty registered, floor left tidy.</p>
+            <p>Certificate issued, warranty registered, floor left tidy</p>
           </li>
         </ol>
       </div>
@@ -182,7 +188,7 @@
       <div class="container areas__grid">
         <div>
           <h2 id="areas-title" class="section-title">Based in Maidstone, out across mid Kent</h2>
-          <p class="areas__note">Within about 20 miles of the yard. Further out for heat pump installs: ask.</p>
+          <p class="areas__note">Within about 20 miles of the yard. Further out for heat pump installs, just ask.</p>
         </div>
         <ul class="areas__list">
           <li class="areas__home">Maidstone</li>
@@ -226,8 +232,8 @@
     <section class="quote" id="quote" aria-labelledby="quote-title">
       <div class="container quote__grid">
         <div class="quote__intro">
-          <h2 id="quote-title" class="quote__title">Boiler down or AC not cooling? Tell&nbsp;us&nbsp;about&nbsp;it.</h2>
-          <p class="quote__lede">We call back within one working hour. No obligation.</p>
+          <h2 id="quote-title" class="quote__title">Boiler down or AC not cooling? Tell&nbsp;us&nbsp;about&nbsp;it</h2>
+          <p class="quote__lede">We call back within one working hour, with no obligation</p>
           <dl class="quote__contact">
             <div><dt>Phone</dt><dd><a href="tel:+441632960418">01632 960 418</a></dd></div>
             <div><dt>Email</dt><dd><a href="mailto:hello@brindleheat.example">hello@brindleheat.example</a></dd></div>
