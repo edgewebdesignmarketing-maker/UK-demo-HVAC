@@ -1,0 +1,44 @@
+:root {
+  /* ===== Lead re-skin block: swap these for the next client ===== */
+  --color-paper: #F8FAFC;        /* Crisp off-white: page canvas */
+  --color-paper-2: #E2E8F0;      /* Cool light grey: surfaces, borders, form ground */
+  --color-paper-3: #CBD5E1;
+  --color-white: #FCFDFE;        /* cards and form ground, tinted toward the slate */
+  --color-ink: #0F172A;          /* Deep slate navy: header, footer, text */
+  --color-ink-2: #1E293B;
+  --color-ink-3: #334155;
+  --color-muted: #475569;
+  --color-dim: #64748B;          /* softer ink for large statement text */
+  --mask-solid: #000;
+  --color-quiet: #94A3B8;        /* muted text on navy */
+  --color-rule: #CBD5E1;
+  --color-rule-dark: #253247;
+  --color-heat: #EA580C;         /* Copper orange: primary actions, heating */
+  --color-heat-deep: #C2410C;    /* copper for small text on light ground (AA) */
+  --color-heat-hover: #D24E0A;
+  --color-air: #0D9488;          /* HVAC teal: air, heat pumps, ventilation */
+  --color-air-deep: #0F766E;     /* teal for small text on light ground (AA) */
+  --color-air-bright: #2DD4BF;   /* teal on navy */
+  --color-accent: var(--color-heat);
+  --color-accent-ink: #FFFAF5;
+  --color-focus: var(--color-ink);   /* ring on light bands */
+  --color-focus-dark: #FBBF24;       /* ring on navy bands */
+  --color-error: #B91C1C; --color-success: #15803D;
+  --font-display: "Archivo", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Inter Tight", ui-sans-serif, system-ui, sans-serif;
+  --font-outlier: var(--font-body);
+  --display-stretch: 87.5%;      /* Archivo semi-condensed */
+  /* ============================================================== */
+
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 32px; --space-2xl: 48px; --space-3xl: 64px; --space-4xl: 96px; --space-5xl: 128px;
+  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1.0625rem; --text-lg: 1.25rem; --text-xl: 1.5625rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
+  --text-display: clamp(2.375rem, 4.6vw + 0.6rem, 4.5rem);
+  --text-section: clamp(2rem, 2.6vw + 1rem, 3.5rem); --text-title: clamp(1.25rem, 0.75vw + 0.875rem, 1.625rem); --text-lead: clamp(1.125rem, 0.5vw + 1rem, 1.5rem);
+  --text-figure: clamp(3rem, 4vw + 1rem, 4.75rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --container: 1280px; --gutter: 48px; --gap-columns: 24px; --section-gap-s: 96px; --section-gap: 128px; --section-gap-l: 160px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+  --radius-card: 16px; --radius-pill: 999px; --rule-hair: 1px; --shadow-card: none;
+  --tracking-display: -0.025em;
+}

@@ -1,0 +1,33 @@
+[
+ {
+  "shape": "trade-trust one-pager",
+  "theme": "custom",
+  "axes": "light/grotesk-condensed/warm",
+  "hero": "full-bleed photo, navy wash, angled edge",
+  "nav": "two-row navy bar",
+  "footer": "navy band",
+  "imagery": "user photo",
+  "photos": [
+   "user: AC engineer"
+  ],
+  "entry": "index.html",
+  "sections": [
+   "hero",
+   "figures",
+   "dealt services",
+   "steps",
+   "areas",
+   "faq",
+   "call-back form",
+   "footer"
+  ],
+  "signature": "scroll-dealt service cards with pointer spotlight",
+  "waived": [
+   "77",
+   "81"
+  ],
+  "prompt": "UK HVAC/plumber demo, Maidstone",
+  "date": "2026-12-12",
+  "mode": "build"
+ }
+]
