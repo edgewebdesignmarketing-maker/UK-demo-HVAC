@@ -222,6 +222,17 @@
     pane.addEventListener('pointerleave', onLeave);
   }
 
+  /* ---------- Mobile action bar: hidden over the hero, slides up once past it ---------- */
+  const bar = document.querySelector('.action-bar');
+  const hero = document.querySelector('.hero');
+  if (bar && hero && 'IntersectionObserver' in window) {
+    new IntersectionObserver(([e]) => {
+      bar.classList.toggle('is-shown', !e.isIntersecting);
+    }, { rootMargin: '0px 0px -40% 0px' }).observe(hero);
+  } else if (bar) {
+    bar.classList.add('is-shown');
+  }
+
   /* ---------- Quote form (validation only; not connected) ---------- */
   const form = document.querySelector('form.form');
   if (form) {

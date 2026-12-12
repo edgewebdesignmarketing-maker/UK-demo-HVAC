@@ -268,7 +268,8 @@ h1, h2, h3 { font-stretch: var(--display-stretch); letter-spacing: var(--trackin
   .site-foot__grid { grid-template-columns: minmax(0, 1fr); }
   .site-foot__links { text-align: left; }
   body { padding-bottom: calc(76px + env(safe-area-inset-bottom)); }
-  .action-bar { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-sm); position: fixed; left: 0; right: 0; bottom: 0; z-index: var(--z-sticky); padding: var(--space-sm) var(--space-md) calc(var(--space-sm) + env(safe-area-inset-bottom)); background: var(--color-ink); border-top: 1px solid var(--color-rule-dark); }
+  .action-bar { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-sm); position: fixed; left: 0; right: 0; bottom: 0; z-index: var(--z-sticky); padding: var(--space-sm) var(--space-md) calc(var(--space-sm) + env(safe-area-inset-bottom)); background: var(--color-ink); border-top: 1px solid var(--color-rule-dark); transition: transform var(--dur-long) var(--ease-out), opacity var(--dur-short) var(--ease-out); }
+  .js .action-bar:not(.is-shown) { transform: translateY(100%); opacity: 0; pointer-events: none; visibility: hidden; transition: transform var(--dur-long) var(--ease-out), opacity var(--dur-short) var(--ease-out), visibility 0s linear var(--dur-long); }
 }
 .svc__tag { margin-top: var(--space-lg); }
 .deal-card .svc__tag { margin-top: 4cqw; }
